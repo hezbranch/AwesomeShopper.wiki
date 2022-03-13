@@ -44,3 +44,7 @@ Layer 7: agent goes to register
 -agent checks that list is completed
 -if completed, agent's shopping list is flagged as done
 -agent pushes cart to register location
+
+**Gift from Hezekiah** <br/>
+`System.out.println("Player currently at coordinate (X,Y): (" + obs.players[0].position[0] + " , "  + obs.players[0].position[1] + ")");`
+
