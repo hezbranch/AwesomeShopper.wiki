@@ -7,6 +7,6 @@ Hey, there! Welcome to the AwesomeShopper wiki!
 This is where we can brainstorm ideas for the project and fail fast for fun.
 
 Current pages:
-* Interaction (Hezekiah)
+*[Agent Interaction: Hezekiah](https://github.com/hezbranch/AwesomeShopper/wiki/Interaction:-Hezekiah)`
 
 
