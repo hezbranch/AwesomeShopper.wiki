@@ -21,13 +21,13 @@ else
 
 #### Implementation 
 The boundaries of the supermarket are about the following
-```Upper Left Corner                         Upper Right Corner
-(0.539, 2.039)                            (18.869, 2.009)```
+```
+Upper Left Corner           Upper Right Corner
+(0.539, 2.039)              (18.869, 2.009)
 
 
 
-
-
-```Lower Left Corner                         Lower Right Corner
-(2.789, 24.149)                           (18.859, 24.089)```
+Lower Left Corner           Lower Right Corner
+(2.789, 24.149)             (18.859, 24.089)
+```
 
