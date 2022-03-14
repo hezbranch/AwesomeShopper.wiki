@@ -31,3 +31,4 @@ Lower Left Corner           Lower Right Corner
 (2.789, 24.149)             (18.859, 24.089)
 ```
 
+Our first step would be constraining the movement of our agent to this bounding perimeter.  
