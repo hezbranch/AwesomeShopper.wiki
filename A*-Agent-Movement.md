@@ -1,7 +1,6 @@
 Quick Notes by Matt
 
-What is A* Algorithm
-
+#### What is A* Algorithm
 
 ```
 //Pseudocode for A Star Algorithm
@@ -17,4 +16,8 @@ else
     move(down);
 ```
 
-How to Apply A* to Supermarket Agent
+#### How to Apply A* to Supermarket Agent
+
+
+#### Implementation 
+
