@@ -1,9 +1,11 @@
 Quick Notes by Matt
 
 What is A* Algorithm
-Pseudocode for A Star Algorithm
+
 
 ```
+//Pseudocode for A Star Algorithm
+
 if (target is to the left of me):
     move(left);
 else
