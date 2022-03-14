@@ -5,9 +5,9 @@ Pseudocode for A Star Algorithm
 ```if (target is to the left of me):
     move(left);
 else
-    move(right);
+    move(right);```
 
-if (target is above me):
+```if (target is above me):
     move(up);
 else
     move(down);```
