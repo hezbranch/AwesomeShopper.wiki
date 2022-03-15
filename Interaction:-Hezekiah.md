@@ -20,3 +20,7 @@ Here's my idea for the agent's interaction behavior:
 * Create test cases for empty food scenario
 * Use keyboard input to test how path resuming works if collision occurs
 * Test each function incrementally or in a different approach
+
+# Updates
+* Mostly completed implementation
+* Adding final changes in branch `interaction-layer-hezekiah`
